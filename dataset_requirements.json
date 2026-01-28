@@ -1,0 +1,33 @@
+{
+  "dataset_structure": {
+    "description": "Organize your brain tumor dataset in the following structure:",
+    "structure": {
+      "dataset/": {
+        "glioma/": "Images of glioma tumors",
+        "meningioma/": "Images of meningioma tumors",
+        "astrocytoma/": "Images of astrocytoma tumors",
+        "pituitary/": "Images of pituitary tumors",
+        "normal/": "Images of normal brain scans"
+      }
+    }
+  },
+  "image_requirements": {
+    "formats": ["JPEG", "PNG", "BMP", "TIFF"],
+    "recommended_size": "At least 224x224 pixels",
+    "color_mode": "RGB or Grayscale (will be converted to RGB)",
+    "file_naming": "Any valid filename"
+  },
+  "dataset_recommendations": {
+    "minimum_images_per_class": 50,
+    "recommended_images_per_class": 200,
+    "total_minimum": 250,
+    "total_recommended": 1000,
+    "balance": "Try to have similar number of images in each class"
+  },
+  "data_sources": [
+    "Medical imaging databases",
+    "Hospital PACS systems",
+    "Public datasets (with proper licensing)",
+    "Research collaborations"
+  ]
+}
